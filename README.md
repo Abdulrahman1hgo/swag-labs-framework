@@ -1,1 +1,1 @@
-# AutoProj
+# swag-labs-framework
