@@ -7,10 +7,10 @@ public class Product {
 
     public Product(String name, double price) {
 
-        if (name.isEmpty()){
+        if (name.isEmpty()) {
             throw new IllegalArgumentException("name is empty");
         }
-        if (price < 0){
+        if (price < 0) {
             throw new IllegalArgumentException("price is below 0");
         }
 
@@ -21,6 +21,7 @@ public class Product {
     public String getName() {
         return name;
     }
+
     public double getPrice() {
         return price;
     }
