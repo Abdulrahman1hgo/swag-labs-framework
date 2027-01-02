@@ -77,4 +77,9 @@ public class ProductsPage extends BasePage {
         click(cartLink);
         return new CartPage(driver);
     }
+
+    public String getUrl() {
+        wait.until(ExpectedConditions.visibilityOfAllElementsLocatedBy(productCard));
+        return driver.getCurrentUrl();
+    }
 }
