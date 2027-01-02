@@ -15,18 +15,18 @@ public class LoginPage extends BasePage {
         super(driver);
     }
 
-    public void open(){
+    public void open() {
         driver.get(Config.BASE_URL);
     }
 
-    public String loginExpectingError(String user, String password){
+    public String loginExpectingError(String user, String password) {
         type(usernameBox, user);
         type(passwordBox, password);
         click(loginButton);
         return text(errorMessage);
     }
 
-    public ProductsPage loginAs(String user){
+    public ProductsPage loginAs(String user) {
         type(usernameBox, user);
         type(passwordBox, Config.PASSWORD);
         click(loginButton);
